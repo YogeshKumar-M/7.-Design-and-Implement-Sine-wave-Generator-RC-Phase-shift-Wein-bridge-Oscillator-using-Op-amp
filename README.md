@@ -64,15 +64,20 @@ Rf = 15K *2=30KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1078" alt="image" src="https://github.com/user-attachments/assets/6a18fe49-ae0b-4218-8cb0-ae4f066b029b" />
+
+<img width="994" height="1598" alt="image" src="https://github.com/user-attachments/assets/c4d6ba3b-0f65-48a8-84ff-d8fc1beedc15" />
+
+<img width="886" height="1599" alt="image" src="https://github.com/user-attachments/assets/60dcc478-b2b6-4dfa-b1a6-5146677ff3f4" />
+<img width="1200" height="1599" alt="image" src="https://github.com/user-attachments/assets/7dc42460-daab-413a-bf72-2534a469e4c5" />
+<img width="1124" height="1598" alt="image" src="https://github.com/user-attachments/assets/d5298fdf-f156-4d55-b2a3-f2ba144de68e" />
 
 
   **MODEL GRAPH:**
-<img width="1080" height="1514" alt="image" src="https://github.com/user-attachments/assets/2a554079-9d5f-4595-a5a2-4febd65dd0c6" />
+<img width="1176" height="1601" alt="image" src="https://github.com/user-attachments/assets/f74449ea-ad8a-4067-ace3-18aea9c4312b" />
 
 
-  **TABULATION:**
-<img width="1535" height="619" alt="WhatsApp Image 2026-12-09 at 12 09 46 PM" src="https://github.com/user-attachments/assets/e49074bb-4207-408c-951b-8bb061649cd4" />
+
+
 
   **LTSPICE SIMULATION ND WAVE FORM:**
 
